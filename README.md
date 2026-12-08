@@ -6,9 +6,9 @@ Built in Kotlin with Jetpack Compose and a Room database, as my individual proje
 
 ## Screenshots
 
-| Goals | Goal detail | Savings | Insights |
+| Goals | Savings | Insights | Profile |
 |---|---|---|---|
-| ![Goals](docs/goals.png) | ![Goal detail](docs/detail.png) | ![Savings](docs/savings.png) | ![Insights](docs/insights.png) |
+| ![Goals](docs/goals.png) | ![Savings](docs/savings.png) | ![Insights](docs/insights.png) | ![Profile](docs/profile.png) |
 
 ## Why I built it
 
